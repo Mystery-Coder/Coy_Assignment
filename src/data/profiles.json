@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Priya Sharma",
+    "age": 23,
+    "photo": "https://randomuser.me/api/portraits/women/1.jpg",
+    "bio": "Coffee addict & weekend hiker. Chasing sunsets one city at a time.",
+    "city": "Mumbai",
+    "college": "IIT Bombay",
+    "interests": ["hiking", "coffee", "photography", "travel"]
+  },
+  {
+    "id": 2,
+    "name": "Anjali Mehta",
+    "age": 25,
+    "photo": "https://randomuser.me/api/portraits/women/2.jpg",
+    "bio": "Bookworm by day, stargazer by night. Ask me about astronomy!",
+    "city": "Bangalore",
+    "college": "IISc",
+    "interests": ["astronomy", "books", "yoga", "cooking"]
+  },
+  {
+    "id": 3,
+    "name": "Kavya Nair",
+    "age": 22,
+    "photo": "https://randomuser.me/api/portraits/women/3.jpg",
+    "bio": "Aspiring chef. I make the best dosas south of the Vindhyas 🍳",
+    "city": "Chennai",
+    "college": "Anna University",
+    "interests": ["cooking", "music", "dance", "travel"]
+  },
+  {
+    "id": 4,
+    "name": "Riya Joshi",
+    "age": 24,
+    "photo": "https://randomuser.me/api/portraits/women/4.jpg",
+    "bio": "Startup hustle by day, dance floor by night. Life is too short for bad playlists.",
+    "city": "Delhi",
+    "college": "Delhi University",
+    "interests": ["dancing", "startups", "music", "fitness"]
+  },
+  {
+    "id": 5,
+    "name": "Meera Patel",
+    "age": 27,
+    "photo": "https://randomuser.me/api/portraits/women/5.jpg",
+    "bio": "UX designer with strong opinions about fonts. Dog mom. ☕",
+    "city": "Pune",
+    "college": "MIT Pune",
+    "interests": ["design", "dogs", "coffee", "gaming"]
+  },
+  {
+    "id": 6,
+    "name": "Shreya Kapoor",
+    "age": 26,
+    "photo": "https://randomuser.me/api/portraits/women/6.jpg",
+    "bio": "Lawyer who watches legal dramas for fun. Catch me arguing about GoT endings.",
+    "city": "Mumbai",
+    "college": null,
+    "interests": ["law", "tv-shows", "running", "wine"]
+  },
+  {
+    "id": 7,
+    "name": "Nandita Rao",
+    "age": 23,
+    "photo": "https://randomuser.me/api/portraits/women/7.jpg",
+    "bio": "Bharatanatyam dancer & ML researcher. The best kind of contradiction.",
+    "city": "Hyderabad",
+    "college": "IIIT Hyderabad",
+    "interests": ["dance", "AI", "classical music", "hiking"]
+  },
+  {
+    "id": 8,
+    "name": "Pooja Iyer",
+    "age": 28,
+    "photo": "https://randomuser.me/api/portraits/women/8.jpg",
+    "bio": "Marathon runner, terrible cook, great taste in Netflix shows.",
+    "city": "Bangalore",
+    "college": null,
+    "interests": ["running", "netflix", "travel", "yoga"]
+  },
+  {
+    "id": 9,
+    "name": "Divya Krishnan",
+    "age": 24,
+    "photo": "https://randomuser.me/api/portraits/women/9.jpg",
+    "bio": "Photographer who prefers film to digital. Slower, grainier, truer. 📷",
+    "city": "Kolkata",
+    "college": "Jadavpur University",
+    "interests": ["photography", "art", "books", "coffee"]
+  },
+  {
+    "id": 10,
+    "name": "Sana Sheikh",
+    "age": 25,
+    "photo": "https://randomuser.me/api/portraits/women/10.jpg",
+    "bio": "Product manager, amateur poet. Building things that matter.",
+    "city": "Mumbai",
+    "college": "SP Jain",
+    "interests": ["product", "poetry", "travel", "music"]
+  },
+  {
+    "id": 11,
+    "name": "Tanvi Desai",
+    "age": 22,
+    "photo": "https://randomuser.me/api/portraits/women/11.jpg",
+    "bio": "Architecture student who sketches strangers in cafes. It is art, not creepy 🎨",
+    "city": "Ahmedabad",
+    "college": "CEPT University",
+    "interests": ["architecture", "sketching", "coffee", "cycling"]
+  },
+  {
+    "id": 12,
+    "name": "Ishita Ghosh",
+    "age": 26,
+    "photo": "https://randomuser.me/api/portraits/women/12.jpg",
+    "bio": "Finance by day, board games by night. I will destroy you at Catan.",
+    "city": "Delhi",
+    "college": "IIM Bangalore",
+    "interests": ["board-games", "finance", "cooking", "reading"]
+  },
+  {
+    "id": 13,
+    "name": "Aishwarya Menon",
+    "age": 29,
+    "photo": "https://randomuser.me/api/portraits/women/13.jpg",
+    "bio": "Pediatric doctor, plant parent. 47 houseplants and counting 🌿",
+    "city": "Kochi",
+    "college": null,
+    "interests": ["plants", "medicine", "hiking", "music"]
+  },
+  {
+    "id": 14,
+    "name": "Ritika Saxena",
+    "age": 23,
+    "photo": "https://randomuser.me/api/portraits/women/14.jpg",
+    "bio": "Gamer, coder, occasional memer. Currently speedrunning life.",
+    "city": "Pune",
+    "college": "COEP",
+    "interests": ["gaming", "coding", "anime", "coffee"]
+  },
+  {
+    "id": 15,
+    "name": "Zara Ahmed",
+    "age": 25,
+    "photo": "https://randomuser.me/api/portraits/women/15.jpg",
+    "bio": "Fashion designer by passion, Swiggy connoisseur by night 🌙",
+    "city": "Delhi",
+    "college": "NIFT",
+    "interests": ["fashion", "food", "travel", "art"]
+  },
+  {
+    "id": 16,
+    "name": "Rahul Verma",
+    "age": 26,
+    "photo": "https://randomuser.me/api/portraits/men/1.jpg",
+    "bio": "Cricket fan who actually plays. Weekend chef, weekday coder.",
+    "city": "Delhi",
+    "college": "Delhi University",
+    "interests": ["cricket", "cooking", "travel", "coding"]
+  },
+  {
+    "id": 17,
+    "name": "Arjun Reddy",
+    "age": 27,
+    "photo": "https://randomuser.me/api/portraits/men/2.jpg",
+    "bio": "Filmmaker with a startup on the side. Every story deserves to be told. 🎬",
+    "city": "Hyderabad",
+    "college": "SRFTI",
+    "interests": ["filmmaking", "music", "travel", "startups"]
+  },
+  {
+    "id": 18,
+    "name": "Karan Singh",
+    "age": 24,
+    "photo": "https://randomuser.me/api/portraits/men/3.jpg",
+    "bio": "Gym rat, software engineer, terrible at small talk. Great at deep conversations.",
+    "city": "Bangalore",
+    "college": "BIT Bangalore",
+    "interests": ["fitness", "coding", "hiking", "sci-fi"]
+  },
+  {
+    "id": 19,
+    "name": "Vikram Nair",
+    "age": 28,
+    "photo": "https://randomuser.me/api/portraits/men/4.jpg",
+    "bio": "Jazz musician by night, finance analyst by day. Life needs a soundtrack. 🎷",
+    "city": "Mumbai",
+    "college": null,
+    "interests": ["jazz", "music", "finance", "coffee"]
+  },
+  {
+    "id": 20,
+    "name": "Aditya Sharma",
+    "age": 25,
+    "photo": "https://randomuser.me/api/portraits/men/5.jpg",
+    "bio": "PhD in Physics. Trying to explain black holes at parties. It never goes well.",
+    "city": "Pune",
+    "college": "IISER Pune",
+    "interests": ["physics", "astronomy", "chess", "reading"]
+  },
+  {
+    "id": 21,
+    "name": "Rohan Kapoor",
+    "age": 23,
+    "photo": "https://randomuser.me/api/portraits/men/6.jpg",
+    "bio": "Travel blogger. 28 countries, 0 plans, infinite stories. Where next?",
+    "city": "Mumbai",
+    "college": null,
+    "interests": ["travel", "photography", "writing", "food"]
+  },
+  {
+    "id": 22,
+    "name": "Nikhil Joshi",
+    "age": 29,
+    "photo": "https://randomuser.me/api/portraits/men/7.jpg",
+    "bio": "Architect who builds sustainable houses. LEGO is research.",
+    "city": "Chennai",
+    "college": "CEPT University",
+    "interests": ["architecture", "sustainability", "lego", "cycling"]
+  },
+  {
+    "id": 23,
+    "name": "Dev Patel",
+    "age": 24,
+    "photo": "https://randomuser.me/api/portraits/men/8.jpg",
+    "bio": "Startup founder, 3 exits in my dreams. Serious about fantasy football. 🏆",
+    "city": "Bangalore",
+    "college": "IIT Madras",
+    "interests": ["startups", "football", "gaming", "reading"]
+  },
+  {
+    "id": 24,
+    "name": "Siddharth Rao",
+    "age": 26,
+    "photo": "https://randomuser.me/api/portraits/men/9.jpg",
+    "bio": "Marine biologist who surfs on weekends. The ocean is the best therapist.",
+    "city": "Goa",
+    "college": null,
+    "interests": ["surfing", "marine biology", "diving", "travel"]
+  },
+  {
+    "id": 25,
+    "name": "Ankur Mishra",
+    "age": 27,
+    "photo": "https://randomuser.me/api/portraits/men/10.jpg",
+    "bio": "Stand-up comedian slash startup lawyer. Life is trial and error — mostly error.",
+    "city": "Delhi",
+    "college": "NLSIU Bangalore",
+    "interests": ["comedy", "law", "hiking", "reading"]
+  },
+  {
+    "id": 26,
+    "name": "Vivek Krishnan",
+    "age": 22,
+    "photo": "https://randomuser.me/api/portraits/men/11.jpg",
+    "bio": "Competitive programmer. Adopted 2 strays. They are better debuggers than me.",
+    "city": "Chennai",
+    "college": "IIT Madras",
+    "interests": ["competitive-programming", "dogs", "chess", "anime"]
+  },
+  {
+    "id": 27,
+    "name": "Dhruv Mehta",
+    "age": 25,
+    "photo": "https://randomuser.me/api/portraits/men/12.jpg",
+    "bio": "Bharatnatyam dancer who also does breakdance. Culture is not a box. 💃",
+    "city": "Ahmedabad",
+    "college": null,
+    "interests": ["dance", "music", "yoga", "travel"]
+  },
+  {
+    "id": 28,
+    "name": "Ishaan Gupta",
+    "age": 28,
+    "photo": "https://randomuser.me/api/portraits/men/13.jpg",
+    "bio": "VC analyst with a soft spot for indie games and ramen.",
+    "city": "Mumbai",
+    "college": "ISB Hyderabad",
+    "interests": ["gaming", "investing", "food", "startups"]
+  },
+  {
+    "id": 29,
+    "name": "Rishabh Tiwari",
+    "age": 23,
+    "photo": "https://randomuser.me/api/portraits/men/14.jpg",
+    "bio": "Music producer, vinyl collector. If the vibe is off, the playlist needs fixing. 🎵",
+    "city": "Kolkata",
+    "college": "Berklee Online",
+    "interests": ["music-production", "vinyl", "photography", "poetry"]
+  },
+  {
+    "id": 30,
+    "name": "Farhan Qureshi",
+    "age": 26,
+    "photo": "https://randomuser.me/api/portraits/men/15.jpg",
+    "bio": "Documentary filmmaker. Human stories are the best ones. Chai over coffee always. ☕",
+    "city": "Lucknow",
+    "college": "FTII Pune",
+    "interests": ["filmmaking", "chai", "writing", "travel"]
+  }
+]

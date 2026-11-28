@@ -21,7 +21,6 @@ export default function MatchList({ matches }: Props) {
   return (
     <div className="grid grid-cols-2 gap-3 px-4 pb-4">
       {matches.map((match) => {
-        const interests: string[] = JSON.parse(match.interests);
         return (
           <div
             key={match.id}
@@ -46,7 +45,7 @@ export default function MatchList({ matches }: Props) {
             </div>
             <div className="p-2.5">
               <div className="flex flex-wrap gap-1">
-                {interests.slice(0, 2).map((interest) => (
+                {match.interests.slice(0, 2).map((interest) => (
                   <span
                     key={interest}
                     className="text-xs bg-rose-50 text-rose-600 rounded-full px-2 py-0.5"

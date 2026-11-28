@@ -6,8 +6,6 @@ interface Props {
 }
 
 export default function ProfileCard({ profile }: Props) {
-  const interests: string[] = JSON.parse(profile.interests);
-
   return (
     <div className="relative w-full h-full rounded-3xl overflow-hidden shadow-xl select-none">
       {/* Full-bleed photo */}
@@ -45,7 +43,7 @@ export default function ProfileCard({ profile }: Props) {
         </p>
 
         <div className="flex flex-wrap gap-1.5">
-          {interests.slice(0, 4).map((interest) => (
+          {profile.interests.slice(0, 4).map((interest) => (
             <span
               key={interest}
               className="px-2.5 py-0.5 bg-white/20 backdrop-blur-sm rounded-full text-white text-xs font-medium"

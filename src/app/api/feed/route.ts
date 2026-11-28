@@ -1,35 +1,14 @@
-import { NextResponse } from "next/server";
-import { db } from "@/db";
-import { profiles, swipes } from "@/db/schema";
-import { notInArray, eq } from "drizzle-orm";
+// Force dynamic rendering — this route reads live in-memory state
+export const dynamic = "force-dynamic";
 
-const LOGGED_IN_USER_ID = 1;
+import { NextResponse } from "next/server";
+import profilesData from "@/data/profiles.json";
+import { swipedIds } from "@/lib/store";
+import type { Profile } from "@/lib/types";
+
+const profiles = profilesData as Profile[];
 
 export async function GET() {
-  try {
-    const swiped = db
-      .select({ id: swipes.targetId })
-      .from(swipes)
-      .where(eq(swipes.swiperId, LOGGED_IN_USER_ID))
-      .all();
-
-    const swipedIds = swiped.map((s) => s.id);
-
-    const feed =
-      swipedIds.length > 0
-        ? db
-            .select()
-            .from(profiles)
-            .where(notInArray(profiles.id, swipedIds))
-            .all()
-        : db.select().from(profiles).all();
-
-    return NextResponse.json({ profiles: feed });
-  } catch (error) {
-    console.error("[GET /api/feed]", error);
-    return NextResponse.json(
-      { error: "Failed to fetch feed" },
-      { status: 500 }
-    );
-  }
+  const feed = profiles.filter((p) => !swipedIds.has(p.id));
+  return NextResponse.json({ profiles: feed });
 }

@@ -6,7 +6,7 @@ export interface Profile {
   bio: string;
   city: string;
   college: string | null;
-  interests: string; // JSON-encoded string[]
+  interests: string[]; // actual array — no longer JSON-encoded string
 }
 
 export type SwipeDirection = "like" | "pass";

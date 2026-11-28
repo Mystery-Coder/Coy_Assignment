@@ -8,7 +8,7 @@ A swipe-based profile discovery feature built as a standalone **Next.js 16** app
 |---|---|
 | Framework | Next.js 16.4 (App Router, Turbopack) |
 | Language | TypeScript |
-| Database | SQLite · `better-sqlite3` · Drizzle ORM |
+| Data | Static JSON (`src/data/profiles.json`) + in-memory store |
 | Animations | Framer Motion |
 | Styling | Tailwind CSS v4 (mobile-first) |
 | Icons | Lucide React |
@@ -21,25 +21,15 @@ A swipe-based profile discovery feature built as a standalone **Next.js 16** app
 npm install
 ```
 
-### 2. Push DB schema
-
-```bash
-npx drizzle-kit push
-```
-
-### 3. Seed 30 mock profiles
-
-```bash
-npx tsx scripts/seed.ts
-```
-
-### 4. Run dev server
+### 2. Run dev server
 
 ```bash
 npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser (or on mobile via your LAN IP).
+
+> **Note**: No database setup required — 30 mock profiles are bundled as static JSON in `src/data/profiles.json`.
 
 ---
 
@@ -83,10 +73,11 @@ src/
 │   ├── MatchModal.tsx          # "It's a Match!" overlay
 │   ├── MatchList.tsx           # Matches grid
 │   └── TabBar.tsx              # Fixed bottom navigation
-├── db/
-│   ├── index.ts                # DB singleton (server-only)
-│   └── schema.ts               # Drizzle table definitions
-└── lib/types.ts                # Shared TypeScript types
+├── data/
+│   └── profiles.json           # 30 seeded mock profiles (static)
+└── lib/
+    ├── types.ts                # Shared TypeScript types
+    └── store.ts                # In-memory swipe/like state
 ```
 
 ---
@@ -94,8 +85,8 @@ src/
 ## Assumptions
 
 - **Single logged-in user**: `id = 1`, name `"Alex"` — no authentication UI needed.
-- **30 profiles** are seeded; **profiles 1–10** have pre-liked Alex, enabling matches during demo.
-- Swipes and matches **persist across page reloads** (stored in SQLite).
+- **30 profiles** are bundled; **profiles 1–10** have pre-liked Alex, enabling matches during demo.
+- Swipes are stored **in-memory** and reset on server restart — acceptable for demo context.
 - Profiles that have already liked Alex are **never revealed** to Alex unless the feeling is mutual — Coy's core privacy promise.
 
 ---

@@ -1,14 +1,13 @@
 import { NextRequest, NextResponse } from "next/server";
-import { db } from "@/db";
-import { swipes, preseededLikes, profiles } from "@/db/schema";
-import { eq } from "drizzle-orm";
+import profilesData from "@/data/profiles.json";
+import { swipedIds, likedIds, PRESEEDED_LIKERS } from "@/lib/store";
+import type { Profile } from "@/lib/types";
 
-const LOGGED_IN_USER_ID = 1;
+const profiles = profilesData as Profile[];
 
 export async function POST(req: NextRequest) {
   try {
-    const body = await req.json();
-    const { targetId, direction } = body as {
+    const { targetId, direction } = (await req.json()) as {
       targetId: number;
       direction: "like" | "pass";
     };
@@ -20,27 +19,18 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    // Record the swipe
-    db.insert(swipes)
-      .values({ swiperId: LOGGED_IN_USER_ID, targetId, direction })
-      .run();
+    swipedIds.add(targetId);
 
     let matched = false;
-    let matchedProfile = null;
+    let matchedProfile: Profile | null = null;
 
     if (direction === "like") {
-      // Check if this profile pre-liked user 1 (Coy's privacy rule: only reveal on mutual match)
-      const preseeded = db
-        .select()
-        .from(preseededLikes)
-        .where(eq(preseededLikes.fromProfileId, targetId))
-        .get();
+      likedIds.add(targetId);
 
-      if (preseeded) {
+      // Only reveal a match if the target already liked Alex (Coy's privacy rule)
+      if (PRESEEDED_LIKERS.has(targetId)) {
         matched = true;
-        matchedProfile =
-          db.select().from(profiles).where(eq(profiles.id, targetId)).get() ??
-          null;
+        matchedProfile = profiles.find((p) => p.id === targetId) ?? null;
       }
     }
 
